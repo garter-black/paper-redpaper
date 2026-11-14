@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "project": "paper-redpaper",
+  "artifact": "index.html",
+  "class": "CAPTURE-ONLY",
+  "class_note": "Captured production bytes; no authored source exists for this page (SOURCE-OF-TRUTH-PLAN.md section 2 criterion 1 fails). This manifest pins the capture and detects drift. It is not evidence of regeneration from source.",
+  "bytes": 79436,
+  "sha256": "7badf6344bfbd366f9fd76cd2518e4ef6350dfb9737b09b446c90a47e2dc953a",
+  "cr_bytes": 1181,
+  "captured_from": "https://paper-redpaper.pages.dev/",
+  "capture_verified_utc": "2026-11-14T01:47Z",
+  "verified_equal": {
+    "working_tree": true,
+    "git_blob": true,
+    "live_pages_dev": true
+  },
+  "host_note": "Custom host redpaper.black.industries serves +563 B edge injection; pages.dev is the origin.",
+  "decision_record": "D:/HecateGithub/PBIWebsites/decisions/paper-redpaper.md"
+}
